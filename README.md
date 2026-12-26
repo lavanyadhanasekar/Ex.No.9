@@ -45,9 +45,36 @@ Tools/LLMs for Video Generation:
 
 # Deliverables:
 1.	The Original Video: Provided Video for reference.
+
+Subject: A futuristic astronaut walking through a neon-lit cyberpunk city alleyway.
+Lighting: Dark, moody night scene punctuated by vibrant pink, cyan, and purple neon signs. Wet pavement reflecting the lights.
+Composition: Low-angle shot, tracking behind the astronaut, establishing a sense of scale with towering skyscrapers.
+Style: Cinematic, photorealistic, sci-fi film still.
 2.	The Final Generated Video: The Video created using your refined prompt.
+
+
+
+https://github.com/user-attachments/assets/ac8fd4d6-5789-4b9a-8d46-651d42b9a37f
+
+
+
+
+
 3.	Prompts Used: The text prompts created during the experiment.
+
+
+
+<img width="1313" height="377" alt="Screenshot 2026-12-26 135504" src="https://github.com/user-attachments/assets/6fc5724d-82c2-485b-8415-82d0456ee648" />
+
+
 4.	Comparison Report: A report highlighting the differences and similarities between the original and generated Videos, along with any adjustments made to the prompt.
+
+
+https://github.com/user-attachments/assets/e7b73b72-f26e-4da4-88aa-d765fbf83d42
+
+
+
+
 
 ## Conclusion:
 By using detailed and well-crafted prompts, text-to-Video generation models can be effective in reproducing an Video closely. The quality of the generated Video depends on how accurately the prompt describes the Video's key elements. The experiment demonstrates the importance of prompt refinement and iteration when working with AI tools to achieve desired outcomes. With practice, the model can generate Videos that closely match real-world visuals, which is useful for creative and practical applications.
